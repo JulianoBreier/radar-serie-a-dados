@@ -13,7 +13,9 @@ LIGAS = {
 }
 
 def buscar_jogos_liga(league_id):
-    url = f"https://api-sports.io{league_id}&season={TEMPORADA}&timezone=America/Sao_Paulo"
+    dominio = "v3.football.api-sports.io"
+    caminho = f"/fixtures?league={league_id}&season={TEMPORADA}&timezone=America/Sao_Paulo"
+    url = f"https://{dominio}{caminho}"
     req = urllib.request.Request(
         url,
         headers={
@@ -24,6 +26,7 @@ def buscar_jogos_liga(league_id):
     with urllib.request.urlopen(req, timeout=30) as response:
         data = json.loads(response.read().decode("utf-8"))
         return data.get("response", [])
+
 
 def processar():
     if not API_KEY:
