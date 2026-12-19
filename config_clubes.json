@@ -1,5 +1,5 @@
 {
-  "versao": 3,
+  "versao": 4,
   "atualizado_em": "2026-12-19",
   "url_jogos_json": "https://githubusercontent.com",
   "clubes": [
@@ -12,7 +12,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Athletico+Paranaense%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
       "canais_youtube": [],
@@ -28,7 +28,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Atl%C3%A9tico+Mineiro%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
       "canais_youtube": [],
@@ -44,7 +44,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22EC+Bahia%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
       "canais_youtube": [],
@@ -59,15 +59,10 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Red+Bull+Bragantino%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
-      "canais_youtube": [
-        {
-          "nome": "Massa Bruta TV",
-          "channel_id": "UC0x9Ypk2Z1lUdR4a88jMC2Q"
-        }
-      ],
+      "canais_youtube": [],
       "id_api_jogos": "794"
     },
     {
@@ -79,15 +74,14 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
-        }
-      ],
-      "canais_youtube": [
+          "url": "https://google.com?q=%22Corinthians%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
+        },
         {
-          "nome": "PodcasTIMÃO",
-          "channel_id": "UC-I7i0YfLPHfUoH6-m2uUAw"
+          "nome": "Google Notícias · ge.globo",
+          "url": "https://google.com?q=%22Corinthians%22+site%3Ahttps%3A%2F%2Fglobo.com+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
+      "canais_youtube": [],
       "id_api_jogos": "131"
     },
     {
@@ -99,7 +93,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Coritiba%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
       "canais_youtube": [],
@@ -114,7 +108,11 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Cruzeiro%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
+        },
+        {
+          "nome": "Google Notícias · ge.globo",
+          "url": "https://google.com?q=%22Cruzeiro%22+site%3Ahttps%3A%2F%2Fglobo.com+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
       "canais_youtube": [],
@@ -129,11 +127,11 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Flamengo%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         },
         {
           "nome": "Google Notícias · ge.globo",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Flamengo%22+site%3Ahttps%3A%2F%2Fglobo.com+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
       "canais_youtube": [],
@@ -148,7 +146,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Fluminense%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
       "canais_youtube": [],
@@ -163,7 +161,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Fortaleza+EC%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
       "canais_youtube": [],
@@ -178,27 +176,18 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Gr%C3%AAmio%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         },
         {
           "nome": "Google Notícias · GZH / Rádio Gaúcha",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Gr%C3%AAmio%22+site%3Ahttps%3A%2F%2Fclicrbs.com.br+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         },
         {
           "nome": "Google Notícias · ge.globo",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Gr%C3%AAmio%22+site%3Ahttps%3A%2F%2Fglobo.com+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
-      "canais_youtube": [
-        {
-          "nome": "Gaúcha",
-          "channel_id": "UCRC3upGcj_decdPi7JXT7Bg"
-        },
-        {
-          "nome": "Bagé TV",
-          "channel_id": "UCg6ONDqJLO_G2kJuxDPxTaA"
-        }
-      ],
+      "canais_youtube": [],
       "id_api_jogos": "130"
     },
     {
@@ -210,7 +199,11 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Internacional%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
+        },
+        {
+          "nome": "Google Notícias · GZH",
+          "url": "https://google.com?q=%22Internacional%22+site%3Ahttps%3A%2F%2Fclicrbs.com.br+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
       "canais_youtube": [],
@@ -225,7 +218,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22EC+Juventude%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
       "canais_youtube": [],
@@ -240,7 +233,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Mirassol%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
       "canais_youtube": [],
@@ -255,7 +248,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Novorizontino%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
       "canais_youtube": [],
@@ -270,11 +263,11 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Palmeiras%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         },
         {
           "nome": "Google Notícias · ge.globo",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Palmeiras%22+site%3Ahttps%3A%2F%2Fglobo.com+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
       "canais_youtube": [],
@@ -289,7 +282,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Santos+FC%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
       "canais_youtube": [],
@@ -304,7 +297,11 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22S%C3%A3o+Paulo+FC%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
+        },
+        {
+          "nome": "Google Notícias · ge.globo",
+          "url": "https://google.com?q=%22S%C3%A3o+Paulo%22+site%3Ahttps%3A%2F%2Fglobo.com+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
       "canais_youtube": [],
@@ -319,7 +316,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Vasco+da+Gama%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
       "canais_youtube": [],
@@ -334,7 +331,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22Vila+Nova+FC%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
       "canais_youtube": [],
@@ -349,7 +346,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://google.com?q=%22EC+Vit%C3%B3ria%22+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
         }
       ],
       "canais_youtube": [],
