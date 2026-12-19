@@ -3,7 +3,9 @@ import re
 import urllib.parse
 import urllib.request
 
-URL_JOGOS = "https://githubusercontent.com"
+USUARIO_GH = "JulianoBreier"
+REPO_GH = "radar-serie-a-dados"
+URL_JOGOS = f"https://githubusercontent.com{USUARIO_GH}/{REPO_GH}/refs/heads/main/jogos.json"
 
 def rss_google(termo, site=None):
     query = f'"{termo}"'
@@ -16,7 +18,10 @@ def rss_google(termo, site=None):
         "gl": "BR",
         "ceid": "BR:pt-419",
     })
-    return f"https://google.com?{params}"
+    dominio_rss = "https://google.com"
+    caminho_rss = "/rss/search"
+    return f"https://{dominio_rss}{caminho_rss}?{params}"
+
 
 # Lista com IDs UC reais já validados + handles para tentativa de resolução
 CLUBES_BASE = [
