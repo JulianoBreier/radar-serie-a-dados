@@ -24,6 +24,7 @@ jobs:
       - name: Executar script de atualização
         env:
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
         run: python atualizar_jogos.py
 
       - name: Salvar jogos.json se houver mudanças
