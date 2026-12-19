@@ -63,7 +63,9 @@ def resolver_id_clube(nome_time, id_fallback):
 def buscar_api_football(league_id):
     if not API_FOOTBALL_KEY:
         return []
-    url = f"https://api-sports.io{league_id}&season={TEMPORADA_HISTORICO}&timezone=America/Sao_Paulo"
+    dominio = "v3.football.api-sports.io"
+    caminho = f"/fixtures?league={league_id}&season={TEMPORADA_HISTORICO}&timezone=America/Sao_Paulo"
+    url = f"https://{dominio}{caminho}"
     req = urllib.request.Request(
         url,
         headers={"x-apisports-key": API_FOOTBALL_KEY, "Accept": "application/json"},
@@ -74,10 +76,13 @@ def buscar_api_football(league_id):
             print(f"Aviso API-Football (liga {league_id}): {data['errors']}")
         return data.get("response", [])
 
+
 def buscar_football_data(codigo_comp):
     if not FOOTBALL_DATA_KEY:
         return []
-    url = f"https://api.football-data.org/v4/competitions/{codigo_comp}/matches"
+    dominio = "api.football-data.org"
+    caminho = f"/v4/competitions/{codigo_comp}/matches"
+    url = f"https://{dominio}{caminho}"
     req = urllib.request.Request(
         url,
         headers={"X-Auth-Token": FOOTBALL_DATA_KEY, "Accept": "application/json"},
