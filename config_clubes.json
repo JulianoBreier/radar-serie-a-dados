@@ -1,7 +1,7 @@
 {
   "versao": 5,
   "atualizado_em": "2026-12-19",
-  "url_jogos_json": "https://githubusercontent.com",
+  "url_jogos_json": "https://raw.githubusercontent.com/JulianoBreier/radar-serie-a-dados/refs/heads/main/jogos.json",
   "clubes": [
     {
       "id": "athletico-pr",
@@ -12,7 +12,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=Athletico-PR&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
       "canais_youtube": [
@@ -33,7 +33,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=Atl%C3%A9tico-MG&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
       "canais_youtube": [],
@@ -49,7 +49,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=Esporte%20Clube%20Bahia&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
       "canais_youtube": [],
@@ -64,7 +64,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=Red%20Bull%20Bragantino&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
       "canais_youtube": [
@@ -84,11 +84,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
-        },
-        {
-          "nome": "Google Notícias · ge.globo",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=Corinthians&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
       "canais_youtube": [
@@ -108,7 +104,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=Coritiba&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
       "canais_youtube": [],
@@ -123,11 +119,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
-        },
-        {
-          "nome": "Google Notícias · ge.globo",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=Cruzeiro%20Esporte%20Clube&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
       "canais_youtube": [],
@@ -142,11 +134,11 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=Flamengo&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         },
         {
           "nome": "Google Notícias · ge.globo",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=Flamengo%20site%3Age.globo.com&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
       "canais_youtube": [
@@ -170,7 +162,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=Fluminense&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
       "canais_youtube": [],
@@ -185,7 +177,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=Fortaleza%20Esporte%20Clube&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
       "canais_youtube": [],
@@ -200,15 +192,11 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
-        },
-        {
-          "nome": "Google Notícias · GZH / Rádio Gaúcha",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=Gr%C3%AAmio&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         },
         {
           "nome": "Google Notícias · ge.globo",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=Gr%C3%AAmio%20site%3Age.globo.com&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
       "canais_youtube": [
@@ -232,11 +220,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
-        },
-        {
-          "nome": "Google Notícias · GZH",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=Sport%20Club%20Internacional&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
       "canais_youtube": [],
@@ -251,7 +235,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=EC%20Juventude&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
       "canais_youtube": [],
@@ -266,7 +250,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=Mirassol%20FC&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
       "canais_youtube": [],
@@ -281,7 +265,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=Gr%C3%AAmio%20Novorizontino&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
       "canais_youtube": [],
@@ -296,11 +280,11 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=Palmeiras&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         },
         {
           "nome": "Google Notícias · ge.globo",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=Palmeiras%20site%3Age.globo.com&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
       "canais_youtube": [],
@@ -315,7 +299,7 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "https://google.com"
+          "url": "https://news.google.com/rss/search?q=Santos%20FC&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
       "canais_youtube": [
@@ -335,60 +319,56 @@
       "feeds_rss": [
         {
           "nome": "Google Notícias",
-          "url": "google.com"
-},
-{
-"nome": "Google Notícias · ge.globo",
-"url": "google.com"
-}
-],
-"canais_youtube": [],
-"id_api_jogos": "126"
-},
-{
-"id": "vasco",
-"nome_exibicao": "Vasco",
-"sigla": "VAS",
-"cor_primaria": "#000000",
-"cor_secundaria": "#FFFFFF",
-"feeds_rss": [
-{
-"nome": "Google Notícias",
-"url": "google.com"
-}
-],
-"canais_youtube": [],
-"id_api_jogos": "133"
-},
-{
-"id": "vila-nova",
-"nome_exibicao": "Vila Nova",
-"sigla": "VIL",
-"cor_primaria": "#C8102E",
-"cor_secundaria": "#FFFFFF",
-"feeds_rss": [
-{
-"nome": "Google Notícias",
-"url": "google.com"
-}
-],
-"canais_youtube": [],
-"id_api_jogos": "142"
-},
-{
-"id": "vitoria",
-"nome_exibicao": "Vitória",
-"sigla": "VIT",
-"cor_primaria": "#C8102E",
-"cor_secundaria": "#000000",
-"feeds_rss": [
-{
-"nome": "Google Notícias",
-"url": "google.com"
-}
-],
-"canais_youtube": [],
-"id_api_jogos": "136"
-}
-]
+          "url": "https://news.google.com/rss/search?q=S%C3%A3o%20Paulo%20FC&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "126"
+    },
+    {
+      "id": "vasco",
+      "nome_exibicao": "Vasco",
+      "sigla": "VAS",
+      "cor_primaria": "#000000",
+      "cor_secundaria": "#FFFFFF",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://news.google.com/rss/search?q=Vasco%20da%20Gama&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "133"
+    },
+    {
+      "id": "vila-nova",
+      "nome_exibicao": "Vila Nova",
+      "sigla": "VIL",
+      "cor_primaria": "#C8102E",
+      "cor_secundaria": "#FFFFFF",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://news.google.com/rss/search?q=Vila%20Nova%20FC&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "142"
+    },
+    {
+      "id": "vitoria",
+      "nome_exibicao": "Vitória",
+      "sigla": "VIT",
+      "cor_primaria": "#C8102E",
+      "cor_secundaria": "#000000",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://news.google.com/rss/search?q=EC%20Vit%C3%B3ria&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "136"
+    }
+  ]
 }
