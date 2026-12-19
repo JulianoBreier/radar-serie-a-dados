@@ -1,0 +1,359 @@
+{
+  "versao": 3,
+  "atualizado_em": "2026-12-19",
+  "url_jogos_json": "https://githubusercontent.com",
+  "clubes": [
+    {
+      "id": "athletico-pr",
+      "nome_exibicao": "Athletico-PR",
+      "sigla": "ATH",
+      "cor_primaria": "#C8102E",
+      "cor_secundaria": "#000000",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "1768",
+      "id_api_jogos_historico": "134"
+    },
+    {
+      "id": "atletico-mg",
+      "nome_exibicao": "Atlético-MG",
+      "sigla": "CAM",
+      "cor_primaria": "#000000",
+      "cor_secundaria": "#FFFFFF",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "1766",
+      "id_api_jogos_historico": "1062"
+    },
+    {
+      "id": "bahia",
+      "nome_exibicao": "Bahia",
+      "sigla": "BAH",
+      "cor_primaria": "#0055A5",
+      "cor_secundaria": "#E30613",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "118"
+    },
+    {
+      "id": "bragantino",
+      "nome_exibicao": "Bragantino",
+      "sigla": "RBB",
+      "cor_primaria": "#C8102E",
+      "cor_secundaria": "#FFFFFF",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [
+        {
+          "nome": "Massa Bruta TV",
+          "channel_id": "UC0x9Ypk2Z1lUdR4a88jMC2Q"
+        }
+      ],
+      "id_api_jogos": "794"
+    },
+    {
+      "id": "corinthians",
+      "nome_exibicao": "Corinthians",
+      "sigla": "COR",
+      "cor_primaria": "#000000",
+      "cor_secundaria": "#FFFFFF",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [
+        {
+          "nome": "PodcasTIMÃO",
+          "channel_id": "UC-I7i0YfLPHfUoH6-m2uUAw"
+        }
+      ],
+      "id_api_jogos": "131"
+    },
+    {
+      "id": "coritiba",
+      "nome_exibicao": "Coritiba",
+      "sigla": "CFC",
+      "cor_primaria": "#00843D",
+      "cor_secundaria": "#FFFFFF",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "147"
+    },
+    {
+      "id": "cruzeiro",
+      "nome_exibicao": "Cruzeiro",
+      "sigla": "CRU",
+      "cor_primaria": "#0033A0",
+      "cor_secundaria": "#FFFFFF",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "135"
+    },
+    {
+      "id": "flamengo",
+      "nome_exibicao": "Flamengo",
+      "sigla": "FLA",
+      "cor_primaria": "#C8102E",
+      "cor_secundaria": "#000000",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        },
+        {
+          "nome": "Google Notícias · ge.globo",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "127"
+    },
+    {
+      "id": "fluminense",
+      "nome_exibicao": "Fluminense",
+      "sigla": "FLU",
+      "cor_primaria": "#7A1F3D",
+      "cor_secundaria": "#00843D",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "124"
+    },
+    {
+      "id": "fortaleza",
+      "nome_exibicao": "Fortaleza",
+      "sigla": "FOR",
+      "cor_primaria": "#0A3D91",
+      "cor_secundaria": "#D8232A",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "154"
+    },
+    {
+      "id": "gremio",
+      "nome_exibicao": "Grêmio",
+      "sigla": "GRE",
+      "cor_primaria": "#0D80BF",
+      "cor_secundaria": "#000000",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        },
+        {
+          "nome": "Google Notícias · GZH / Rádio Gaúcha",
+          "url": "https://google.com"
+        },
+        {
+          "nome": "Google Notícias · ge.globo",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [
+        {
+          "nome": "Gaúcha",
+          "channel_id": "UCRC3upGcj_decdPi7JXT7Bg"
+        },
+        {
+          "nome": "Bagé TV",
+          "channel_id": "UCg6ONDqJLO_G2kJuxDPxTaA"
+        }
+      ],
+      "id_api_jogos": "130"
+    },
+    {
+      "id": "internacional",
+      "nome_exibicao": "Internacional",
+      "sigla": "INT",
+      "cor_primaria": "#E30613",
+      "cor_secundaria": "#FFFFFF",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "119"
+    },
+    {
+      "id": "juventude",
+      "nome_exibicao": "Juventude",
+      "sigla": "JUV",
+      "cor_primaria": "#00A650",
+      "cor_secundaria": "#FFFFFF",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "152"
+    },
+    {
+      "id": "mirassol",
+      "nome_exibicao": "Mirassol",
+      "sigla": "MIR",
+      "cor_primaria": "#F9C000",
+      "cor_secundaria": "#00843D",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "7848"
+    },
+    {
+      "id": "novorizontino",
+      "nome_exibicao": "Novorizontino",
+      "sigla": "NOV",
+      "cor_primaria": "#F9C000",
+      "cor_secundaria": "#000000",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "7834"
+    },
+    {
+      "id": "palmeiras",
+      "nome_exibicao": "Palmeiras",
+      "sigla": "PAL",
+      "cor_primaria": "#006437",
+      "cor_secundaria": "#FFFFFF",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        },
+        {
+          "nome": "Google Notícias · ge.globo",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "121"
+    },
+    {
+      "id": "santos",
+      "nome_exibicao": "Santos",
+      "sigla": "SAN",
+      "cor_primaria": "#000000",
+      "cor_secundaria": "#FFFFFF",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "128"
+    },
+    {
+      "id": "sao-paulo",
+      "nome_exibicao": "São Paulo",
+      "sigla": "SAO",
+      "cor_primaria": "#E30613",
+      "cor_secundaria": "#000000",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "126"
+    },
+    {
+      "id": "vasco",
+      "nome_exibicao": "Vasco",
+      "sigla": "VAS",
+      "cor_primaria": "#000000",
+      "cor_secundaria": "#FFFFFF",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "133"
+    },
+    {
+      "id": "vila-nova",
+      "nome_exibicao": "Vila Nova",
+      "sigla": "VIL",
+      "cor_primaria": "#C8102E",
+      "cor_secundaria": "#FFFFFF",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "142"
+    },
+    {
+      "id": "vitoria",
+      "nome_exibicao": "Vitória",
+      "sigla": "VIT",
+      "cor_primaria": "#C8102E",
+      "cor_secundaria": "#000000",
+      "feeds_rss": [
+        {
+          "nome": "Google Notícias",
+          "url": "https://google.com"
+        }
+      ],
+      "canais_youtube": [],
+      "id_api_jogos": "136"
+    }
+  ]
+}
