@@ -36,7 +36,17 @@
           "url": "https://news.google.com/rss/search?q=Atl%C3%A9tico-MG&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
-      "canais_youtube": [],
+      "canais_youtube": [
+        {
+          "nome": "Galo TV",
+          "channel_id": "UC0BhAOfmm1tJaJkPyTM9D_g"
+        },
+        {
+          "nome": "Fala Galo",
+          "channel_id": "UCTvyZuW5pOsz9q5wCefRsrg"
+        }
+        
+      ],
       "id_api_jogos": "1766",
       "id_api_jogos_historico": "1062"
     },
@@ -52,7 +62,17 @@
           "url": "https://news.google.com/rss/search?q=Esporte%20Clube%20Bahia&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
-      "canais_youtube": [],
+      "canais_youtube": [
+        {
+          "nome": "TV Bahêa",
+          "channel_id": "UCcqRCjHozEb9CQHwf_cffdQ"
+                  },
+        {
+          "nome": "Sou Mais Bahia",
+          "channel_id": "UC3j9jI66ngMbKm8NwSTGo3Q"
+        }
+
+      ],
       "id_api_jogos": "118"
     },
     {
@@ -91,6 +111,10 @@
         {
           "nome": "PodcasTIMÃO",
           "channel_id": "UC-I7i0YfLPHfUoH6-m2uUAw"
+                  },
+        {
+          "nome": "Café do Setorista",
+          "channel_id": "UC6Dz2zDcLLMh12sswHsRk3w"
         }
       ],
       "id_api_jogos": "131"
@@ -107,7 +131,17 @@
           "url": "https://news.google.com/rss/search?q=Coritiba&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
-      "canais_youtube": [],
+      "canais_youtube": [
+        {
+          "nome": "TV Coxa | Coritiba",
+          "channel_id": "UCbCD35_3aBxTYcpm8M2LviA"
+                  },
+        {
+          "nome": "COXAnautas",
+          "channel_id": "UCynwTFoRCvZ5sySc-zp_9cw"
+        }
+       
+      ],
       "id_api_jogos": "147"
     },
     {
@@ -122,7 +156,17 @@
           "url": "https://news.google.com/rss/search?q=Cruzeiro%20Esporte%20Clube&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
-      "canais_youtube": [],
+      "canais_youtube": [
+        {
+          "nome": "TV CRUZEIRO | Cruzeiro Esporte Clube",
+          "channel_id": "UCqifkpdmE1z3VhfQoJzwpJQ"
+                  },
+        {
+          "nome": "Samuca TV",
+          "channel_id": "UC6pQ2mcqn2t8nTxiwQePtiA"
+        }
+        
+      ],
       "id_api_jogos": "135"
     },
     {
@@ -144,11 +188,11 @@
       "canais_youtube": [
         {
           "nome": "Flamengo TV",
-          "channel_id": "UCOa-qksFV9VUoqUKfqLm84A"
+          "channel_id": "UCOa-WaNwQaoyFHLCDk7qKIw"
         },
         {
           "nome": "Coluna do Fla",
-          "channel_id": "UCOH0UtunvcZaCHkvkodTmjg"
+          "channel_id": "UCOH0UtunvcOtBYvmHfHK3Nw"
         }
       ],
       "id_api_jogos": "127"
@@ -165,7 +209,11 @@
           "url": "https://news.google.com/rss/search?q=Fluminense&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         }
       ],
-      "canais_youtube": [],
+      "canais_youtube": [
+
+
+        
+      ],
       "id_api_jogos": "124"
     },
     {
