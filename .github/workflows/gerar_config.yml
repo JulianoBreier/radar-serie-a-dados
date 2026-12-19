@@ -1,0 +1,30 @@
+name: Gerar Config Clubes YouTube
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Resolver canais e gerar config_clubes.json
+        run: python gerar_config.py
+
+      - name: Salvar config_clubes.json no repositório
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add config_clubes.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Gera config_clubes.json com canais do YouTube" && git push)
